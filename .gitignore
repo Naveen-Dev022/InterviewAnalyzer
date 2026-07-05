@@ -1,0 +1,28 @@
+# .NET
+bin/
+obj/
+.vs/
+TestResults/
+
+# User files
+*.user
+*.suo
+
+# Logs
+*.log
+
+# Angular
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.angular/
+
+# VS Code
+.vscode/
+
+# Environment files
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
